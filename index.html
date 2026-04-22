@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tank Battle Game</title>
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            background: #111;
+            font-family: Arial, sans-serif;
+        }
+        #gameContainer {
+            text-align: center;
+            color: white;
+        }
+        canvas {
+            border: 2px solid #0f0;
+            background: #000;
+            display: block;
+            margin: 0 auto;
+        }
+        #score {
+            font-size: 24px;
+            margin: 10px;
+        }
+        #gameOver {
+            display: none;
+            font-size: 48px;
+            color: red;
+            margin-top: 20px;
+        }
+        #restartBtn {
+            padding: 10px 20px;
+            font-size: 18px;
+            background: #0f0;
+            border: none;
+            cursor: pointer;
+            margin-top: 20px;
+        }
+        #instructions {
+            margin-top: 10px;
+            color: #aaa;
+            font-size: 14px;
+        }
+    </style>
+</head>
+<body>
+    <div id="gameContainer">
+        <h1>Tank Battle</h1>
+        <div id="score">Score: 0</div>
+        <canvas id="gameCanvas" width="800" height="600"></canvas>
+        <div id="gameOver">Game Over!</div>
+        <button id="restartBtn">Restart Game</button>
+        <div id="instructions">
+            Use W A S D to move, SPACE to shoot. Destroy enemy tanks.
+        </div>
+    </div>
+    <script src="game.js"></script>
+</body>
+</html>
